@@ -16,6 +16,9 @@ La aplicación queda disponible en:
 
 http://localhost:5176
 
+credenciales para iniciar sesión
+USER: a.berrio@yopmail.com
+PASSWORD: AmuFK8G4Bh64Q1uX+IxQhw==
 Tecnologías utilizadas
 
 Durante el desarrollo utilicé:
